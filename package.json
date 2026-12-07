@@ -20,8 +20,8 @@
     "three": "0.187.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
-    "vite": "8.3.8"
+    "@playwright/test": "1.65.2",
+    "vite": "8.4.0"
   },
   "engines": {
     "node": ">=22.12.0"
